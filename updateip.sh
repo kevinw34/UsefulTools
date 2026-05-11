@@ -1,5 +1,6 @@
 #!/bin/bash
-# a small script to update ip address in .env as it is dhcp environment
+# a small Mac script to update ip address in .env for dhcp environment
+# env name is N8N_HOST=aaa.bbb.ccc.ddd
 
 CONFIG_FILE=".env"
 # macOS 獲取內網 IP 方式
